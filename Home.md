@@ -2,10 +2,17 @@ Welcome to the portfolio wiki!
 
 # Design
 
-# Networking
+# Setup
 I had to make lots of little one-time tasks in order to set up the network infrastructure for this portfolio. Those tasks are described here in case they need to be done again.
-## Hosting Environment
-### Nginx Configuration
+### [Hardware Configuration](https://github.com/strigiforme/portfolio/wiki/Hardware-Configuration)
+All of the setup that was done on the raspberry pi to host hardware.
+### [Router Configuration](https://github.com/strigiforme/portfolio/wiki/Router-Configuration) 
+I had to configure several settings on my router for my raspberry pi to host the portfolio securely.
+### [DNS Configuration](https://github.com/strigiforme/portfolio/wiki/DNS)
+After buying my domain name (howardpearce.ca), I had to configure Resource Records to direct requests to my local hardware.
+### [Nginx Configuration](https://github.com/strigiforme/portfolio/wiki/Nginx)
+
+
 ### SSL Setup
 SSL certificate is managed using Certbot. Certbot CLI tool automatically adds the required files to Nginx. See https://certbot.eff.org/instructions?ws=nginx&os=ubuntufocal
 ## Security
