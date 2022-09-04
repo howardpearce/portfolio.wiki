@@ -11,6 +11,6 @@ I had to configure several settings on my router for my raspberry pi to host the
 ### [DNS Configuration](https://github.com/strigiforme/portfolio/wiki/DNS)
 After buying my domain name (howardpearce.ca), I had to configure Resource Records to direct requests to my local hardware.
 ### [Nginx Configuration](https://github.com/strigiforme/portfolio/wiki/Nginx)
-
+I am using Nginx to host my portfolio. Configuration is discussed within.
 
 
