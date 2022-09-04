@@ -13,16 +13,4 @@ After buying my domain name (howardpearce.ca), I had to configure Resource Recor
 ### [Nginx Configuration](https://github.com/strigiforme/portfolio/wiki/Nginx)
 
 
-### SSL Setup
-SSL certificate is managed using Certbot. Certbot CLI tool automatically adds the required files to Nginx. See https://certbot.eff.org/instructions?ws=nginx&os=ubuntufocal
-## Security
-### UFW Setup
-[UFW (Uncomplicated Firewall)](https://github.com/strigiforme/portfolio/wiki/UFW) is used as a security measure for my deployment environment.
-### DMZ Setup
-I am also using a DMZ for added security. This is a built-in feature on my router (Bell Home Hub 3000)
-ws=nginx&os=ubuntufocal for more setup instructions. 
-## DDNS & DNS Setup
-[DNS Setup](https://github.com/strigiforme/portfolio/wiki/DNS) is managed using Google Domains.
-## Port Forwarding Setup
-
 
