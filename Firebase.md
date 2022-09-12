@@ -30,3 +30,6 @@ In order to push updates to local hardware, you need to install angular's fireba
 2. Add angular dependencies: `ng add @angular/fire` 
 3. Fill the prompts accordingly 
 4. deploy changes using `ng deploy`
+
+# Configure to use my domain name
+I was able to follow [these instructions](https://firebase.google.com/docs/hosting/custom-domain) to redirect my firebase app to my domain name. SSL is built in.
