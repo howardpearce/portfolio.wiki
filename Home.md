@@ -9,9 +9,12 @@ All of the setup that was done on the raspberry pi to host hardware.
 ### [Router Configuration](https://github.com/strigiforme/portfolio/wiki/Router-Configuration) 
 I had to configure several settings on my router for my raspberry pi to host the portfolio securely.
 ### [DNS Configuration](https://github.com/strigiforme/portfolio/wiki/DNS)
-After buying my domain name (howardpearce.ca), I had to configure Resource Records to direct requests to my local hardware.\
+After buying my domain name (howardpearce.ca), I had to configure Resource Records to direct requests to my local hardware.
 ### [Firebase Configuration](https://github.com/strigiforme/portfolio/wiki/Firebase)
 Firebase configuration and setup process
+
+# Archive
+Pages that are no longer useful go here.
 ### [Nginx Configuration](https://github.com/strigiforme/portfolio/wiki/Nginx)
 Nginx was originally used. Keeping setup for posterity.
 
