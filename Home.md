@@ -2,6 +2,11 @@ Welcome to the portfolio wiki!
 
 # Design
 
+# Workflow
+
+## Deployment
+Deployment is managed using Angular's Firebase integration. To deploy the most recent changes to production, run the command `ng deploy`.
+
 # Setup
 I had to make lots of little one-time tasks in order to set up the network infrastructure for this portfolio. Those tasks are described here in case they need to be done again.
 ### [Hardware Configuration](https://github.com/strigiforme/portfolio/wiki/Hardware-Configuration)
