@@ -8,7 +8,9 @@ Create a branch by opening the issue and pressing the 'create' branch button. Th
 Write code for the solution, and commit regularly. Commits should follow the [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) specification. Once all the work for the branch is done, be sure to `git rebase` to make the commit history clearer.
 ## 4. Updating Changelog
 Using standard-version, increment the changelog. I don't usually trust standard-version to decide the version number so I use the command `npm run release -- --release-as VERSION_NUM`. 
-## 5. Merge to develop
-Create a merge request to merge into the `develop` branch. Once enough features have been added, a merge to `master` may be done.
-## 6. Clean up
+## 5. Create a pull request
+Create a pull request to merge into the `develop` branch. Label the pull request appropriately and assign a reviewer. After the pull request is made, ensure that the Github CI is successful. If CI fails, investigate the failure and fix it.
+## 6. Merge to develop
+Merge into the `develop` branch. Once enough features have been added, a merge to `master` may be done.
+## 7. Clean up
 Delete the leftover branch, and mark your issue as done. Leave a comment of the work done in the issue.
