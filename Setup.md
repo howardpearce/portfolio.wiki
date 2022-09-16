@@ -6,3 +6,5 @@ All of the setup that was done on the raspberry pi to host hardware.
 I had to configure several settings on my router for my raspberry pi to host the portfolio securely.
 ## [Firebase Configuration](https://github.com/strigiforme/portfolio/wiki/Firebase)
 Firebase configuration and setup process
+## [Continuous Integration](https://github.com/strigiforme/portfolio/wiki/Continuous-Integration) 
+How CI and test frameworks are set up
