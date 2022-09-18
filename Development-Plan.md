@@ -4,9 +4,23 @@ This page covers the timeline and order of features in which the portfolio shoul
 # Design
 The design for the portfolio was completed the [Initial Design Milestone](https://github.com/strigiforme/portfolio/milestone/1). The final design to implement can be viewed in [Issue #8](https://github.com/strigiforme/portfolio/issues/8). This design should be implemented as closely as possible, with improvements to responsive elements and animation being added later.
 
-# Implementation of Design
+# Implementation
 The order in which features should be implemented is listed below. Implementation in this order should allow for minimal refactoring, and smooth deployment + versioning of the portfolio. Each feature should have a separate Github issue created and will have more implementation details. Each section below has a version number that it should be implemented under. Once a section is complete, the version number should be implemented to be the parent version number.
 
+## Gantt Chart
+Here's a quick overview of the implementation described below described using a Gantt chart. As a forewarning, the projected dates are not specific and likely will be incorrect.
+```mermaid
+gantt
+    title Portfolio Development Timeline
+    dateFormat  YYYY-MM-DD
+    section Development
+    Version 0.2.0    :a1, 2022-09-18, 7d
+    Version 0.3.0    :after a1  , 3d
+    Version 0.4.0    :5d
+    Version 0.5.0    :4d
+    Version 0.6.0    :6d
+    Version 1.0.0    :5d
+```
 ## Version 0.2.0
 ### 0.1.1 Implement Grid Structure
 Create a CSS grid that will contain and section off all of the important elements in the portfolio. Each 'section' (Home, about, experience, etc.) of the portfolio can be considered a grid and should not have its sub-structure implemented. 
