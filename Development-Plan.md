@@ -21,38 +21,38 @@ gantt
     Version 0.6.0    :6d
     Version 1.0.0    :5d
 ```
-## Version 0.2.0
-### 0.1.1 Implement Grid Structure
+## Version 0.1.0
+### 0.0.1 Implement Grid Structure
 Create a CSS grid that will contain and section off all of the important elements in the portfolio. Each 'section' (Home, about, experience, etc.) of the portfolio can be considered a grid and should not have its sub-structure implemented. 
-### 0.1.2 Implement Color Switching
+### 0.0.2 Implement Color Switching
 Using CSS variables, declare the color scheme of the website and implement a javascript function that inverts those colors from dark to light. These CSS variables should be used for all colors in the portfolio
-### 0.1.3 Implement 'Home' Section
+### 0.0.3 Implement 'Home' Section
 The entire home page should be implemented excluding the ThreeJS particle effect. Due to its complexity, that should be solved in a separate issue.
-### 0.1.4 ThreeJS particle effect
+### 0.0.4 ThreeJS particle effect
 Implement the ThreeJS particle effect that I created as a [codepen](https://codepen.io/strigiforme/pen/yLKjwya).
 
-## Version 0.3.0
-### 0.2.1 Implement About Section
+## Version 0.2.0
+### 0.1.1 Implement About Section
 This is a fairly simple section that should be easy to complete.
-### 0.2.2 Get headshots taken
+### 0.1.2 Get headshots taken
 Have some nicer photos of myself taken and add them to the portfolio to replace the current one.
 
-## Version 0.4.0
-### 0.3.1 Implement Experience Section
+## Version 0.3.0
+### 0.2.1 Implement Experience Section
 Implement the experience section
-### 0.3.2 Implement Experience Switching
+### 0.2.2 Implement Experience Switching
 Add functionality to view different job experiences by clicking on other jobs
 
-## Version 0.5.0
-### 0.4.1 Implement Contact Section
+## Version 0.4.0
+### 0.3.1 Implement Contact Section
 Implement the Contact section. Easily done
-### 0.4.2 Implement Footer
+### 0.3.2 Implement Footer
 Implement the footer at the bottom of the page
-### 0.4.3 Implement static elements
-Implement the color changing interface that is statically viewed on the website.
+### 0.3.3 Implement static elements
+Implement the color-changing interface that is statically viewed on the website.
 
-## Version 0.6.0
-### 0.5.1 Implement Animations
+## Version 0.5.0
+### 0.4.1 Implement Animations
 Add some scroll-based animations to make the portfolio appear more lively
 
 ## Version 1.0.0
