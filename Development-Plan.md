@@ -14,11 +14,11 @@ gantt
     title Portfolio Development Timeline
     dateFormat  YYYY-MM-DD
     section Development
-    Version 0.2.0    :a1, 2022-09-18, 7d
-    Version 0.3.0    :after a1  , 3d
-    Version 0.4.0    :5d
-    Version 0.5.0    :4d
-    Version 0.6.0    :6d
+    Version 0.1.0    :a1, 2022-09-18, 7d
+    Version 0.2.0    :after a1  , 3d
+    Version 0.3.0    :5d
+    Version 0.4.0    :4d
+    Version 0.5.0    :6d
     Version 1.0.0    :5d
 ```
 ## Version 0.1.0
